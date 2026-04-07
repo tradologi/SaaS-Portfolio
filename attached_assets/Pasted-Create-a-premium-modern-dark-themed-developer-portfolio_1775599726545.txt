@@ -1,0 +1,221 @@
+Create a premium, modern, dark-themed developer portfolio website inspired by Stripe, Linear, and Zorvyn.
+
+⚠️ HARD REQUIREMENTS:
+
+* Must work on GitHub Pages (STATIC ONLY)
+* Tech stack:
+
+  * React (Vite)
+  * Tailwind CSS
+  * Framer Motion
+* NO backend / NO Express / NO database
+
+---
+
+# 🎨 DESIGN
+
+* Dark gradient (navy → purple → teal glow)
+* Glassmorphism cards
+* Gradient headings
+* Smooth animations
+* SaaS-level spacing and layout
+* Grid background + glow blobs
+
+---
+
+# 🧱 NAVBAR
+
+* Logo: “Pradeep”
+* Links: Home, Projects, Skills, Experience, Contact
+* CTA: “Hire Me”
+* Sticky + blur
+
+---
+
+# 🔥 HERO SECTION (IMPORTANT)
+
+Heading:
+“Building Intelligent, Scalable AI Systems”
+
+Subtext:
+“AI/ML Engineer specializing in LLM apps, RAG pipelines, and full-stack AI systems.”
+
+👉 ADD 3 BUTTONS (IMPORTANT ORDER):
+
+1. **Download Resume (PRIMARY)**
+
+   * Link to resume PDF file
+   * Label: “Download Resume”
+2. View Projects
+3. GitHub
+
+---
+
+# 📊 STATS (GLASS CARDS)
+
+* 7+ Projects Built
+* 70K+ Data Points Processed
+* 84% Model Accuracy
+* 40% Efficiency Boost
+
+---
+
+# 👨‍💻 ABOUT
+
+“Final-year B.Tech AI/ML student building production-grade LLM apps using Next.js, LangChain, and RAG pipelines. Passionate about scalable AI systems and real-world problem solving.”
+
+---
+
+# 🧠 SKILLS (EXPANDED)
+
+Programming:
+
+* Python, C++, SQL, R, JavaScript, TypeScript
+
+Frontend:
+
+* React, Next.js, Vite, Tailwind CSS, Recharts
+
+Backend (mention but no implementation):
+
+* Node.js, Express, REST APIs
+
+AI/ML:
+
+* LangChain, RAG, GPT-4o-mini, Gemini API
+* PyTorch, Transformers, Fine-tuning
+* FAISS, Vector DBs
+
+Data & Tools:
+
+* Power BI, Tableau, MySQL, PostgreSQL, MongoDB
+* Git, Docker, Postman
+
+---
+
+# 🚀 PROJECTS (VERY IMPORTANT — 7+ PROJECTS)
+
+Create premium cards with:
+
+* gradient border
+* hover animation
+* tech stack tags
+* GitHub button
+
+---
+
+## 1. SwipeSmart AI (Credit Card Reward Maximizer)
+
+“AI-powered FinTech assistant that recommends best credit card for cashback using RAG pipeline.”
+
+Tech:
+Python, LangChain, FAISS, BeautifulSoup, Requests, GPT-4o-mini, Vector Search, Caching
+
+---
+
+## 2. ExpenseChat.ai (Finance Dashboard + AI Chat)
+
+“AI-based personal finance assistant with natural language queries and real-time analytics dashboard.”
+
+Tech:
+React, Vite, Recharts, Context API, Gemini API, NLP
+
+---
+
+## 3. NextFlow (LLM Workflow Builder)
+
+“Drag-and-drop node-based LLM pipeline builder with DAG execution.”
+
+Tech:
+Next.js, TypeScript, React Flow, Gemini API, Trigger.dev
+
+---
+
+## 4. AI Chatbot Assistant
+
+“Conversational AI chatbot using LLM APIs with contextual memory.”
+
+Tech:
+React, Node.js (concept), Gemini API, Prompt Engineering
+
+---
+
+## 5. Data Analytics Dashboard
+
+“Interactive dashboard analyzing large datasets with visual insights.”
+
+Tech:
+Power BI, Python, Pandas, SQL
+
+---
+
+## 6. ML Customer Segmentation
+
+“Machine learning model achieving 84% accuracy for customer segmentation.”
+
+Tech:
+Python, Scikit-learn, Pandas, Feature Engineering
+
+---
+
+## 7. RAG Document Search System
+
+“Search engine for documents using embeddings and vector retrieval.”
+
+Tech:
+LangChain, FAISS, LLM, Embeddings
+
+---
+
+## 8. Portfolio Website (this one)
+
+“Modern SaaS-style portfolio with animations and glass UI.”
+
+Tech:
+React, Tailwind, Framer Motion
+
+---
+
+# 💼 EXPERIENCE
+
+IBM SkillsBuild Intern:
+“Analyzed 70K+ transactions, built ML models (84% accuracy), and developed dashboards improving efficiency by 25%.”
+
+---
+
+# 📩 CONTACT
+
+Email:
+[pradeepsingh73856@gmail.com](mailto:pradeepsingh73856@gmail.com)
+
+LinkedIn:
+linkedin.com/in/singhxpradeep
+
+CTA:
+“Let’s build something amazing together”
+
+---
+
+# ⚡ ANIMATIONS
+
+* Framer Motion scroll animations
+* hover scale + glow
+* staggered cards
+* smooth transitions
+
+---
+
+# 📁 OUTPUT
+
+* Full React + Vite project
+* Tailwind configured
+* Resume PDF placed in /public folder
+* Download button working
+* Works with `npm run build`
+* GitHub Pages compatible
+
+---
+
+# 🎯 GOAL
+
+Portfolio that looks like a funded startup product and gets immediate recruiter attention for AI/ML + Full Stack roles.
