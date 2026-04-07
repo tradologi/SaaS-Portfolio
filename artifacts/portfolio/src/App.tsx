@@ -20,7 +20,6 @@ import {
   Download,
   Server,
   BarChart3,
-  Search,
   Bot,
   Globe
 } from "lucide-react";
@@ -110,20 +109,6 @@ const projects = [
     color: "green"
   },
   {
-    title: "ML Customer Segmentation",
-    description: "Machine learning model achieving 84% accuracy for intelligent customer segmentation and targeting.",
-    tags: ["Python", "Scikit-learn", "Pandas", "Feature Engineering", "ML"],
-    icon: <BrainCircuit className="w-8 h-8 text-pink-400" />,
-    color: "pink"
-  },
-  {
-    title: "RAG Document Search",
-    description: "Semantic search engine for documents using embeddings, vector retrieval, and LLM-powered answers.",
-    tags: ["LangChain", "FAISS", "LLM", "Embeddings", "Vector DB"],
-    icon: <Search className="w-8 h-8 text-orange-400" />,
-    color: "orange"
-  },
-  {
     title: "Portfolio Website",
     description: "Modern SaaS-style developer portfolio with glassmorphism UI, scroll animations, and dark theme.",
     tags: ["React", "Tailwind", "Framer Motion", "Vite"],
@@ -192,8 +177,8 @@ export default function App() {
         className="fixed top-0 left-0 right-0 z-50 backdrop-blur-xl transition-all duration-300"
       >
         <div className="container mx-auto px-6 h-20 flex items-center justify-between">
-          <button onClick={() => scrollTo("hero")} className="text-2xl font-bold tracking-tighter text-gradient">
-            Pradeep.
+          <button onClick={() => scrollTo("hero")} className="text-3xl font-bold tracking-tighter text-gradient">
+            Pradeep Singh.
           </button>
 
           <div className="hidden md:flex items-center gap-8">
@@ -209,14 +194,6 @@ export default function App() {
           </div>
 
           <div className="hidden md:flex items-center gap-3">
-            <a
-              href="/resume.pdf"
-              download="Pradeep_Singh_Resume.pdf"
-              className="btn-outline px-4 py-2 text-sm flex items-center gap-2"
-            >
-              <Download size={15} />
-              Resume
-            </a>
             <button onClick={() => scrollTo("contact")} className="btn-primary px-5 py-2 text-sm">
               Hire Me
             </button>
@@ -308,7 +285,7 @@ export default function App() {
                 onClick={() => scrollTo("projects")}
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
-                className="btn-outline w-full sm:w-auto px-8 py-4 text-base flex items-center justify-center gap-2 group"
+                className="btn-primary w-full sm:w-auto px-8 py-4 text-base flex items-center justify-center gap-2 group"
               >
                 View Projects
                 <ChevronRight size={18} className="group-hover:translate-x-1 transition-transform" />
