@@ -74,25 +74,31 @@ const SectionHeading = ({ children, align = "left" }: { children: React.ReactNod
 
 const projects = [
   {
-    title: "SwipeSmart AI",
-    description: "AI-powered FinTech assistant that recommends best credit card for cashback using RAG pipeline.",
-    tags: ["Python", "LangChain", "FAISS", "GPT-4o-mini", "BeautifulSoup", "Vector Search"],
-    icon: <Cpu className="w-8 h-8 text-teal-400" />,
-    color: "teal"
-  },
-  {
     title: "ExpenseChat.ai",
     description: "AI-based personal finance assistant with natural language queries and real-time analytics dashboard.",
     tags: ["React", "Vite", "Recharts", "Gemini API", "Context API", "NLP"],
     icon: <LineChart className="w-8 h-8 text-purple-400" />,
-    color: "purple"
+    color: "purple",
+    github: "https://github.com/tradologi/ExpenseChat.ai",
+    live: "https://expense-chat-ai.vercel.app"
+  },
+  {
+    title: "SwipeSmart AI",
+    description: "AI-powered FinTech assistant that recommends best credit card for cashback using RAG pipeline.",
+    tags: ["Python", "LangChain", "FAISS", "GPT-4o-mini", "BeautifulSoup", "Vector Search"],
+    icon: <Cpu className="w-8 h-8 text-teal-400" />,
+    color: "teal",
+    github: "https://github.com/tradologi/credit-card-reward-maximizer-",
+    live: "https://github.com/tradologi/credit-card-reward-maximizer-"
   },
   {
     title: "NextFlow",
     description: "Drag-and-drop node-based LLM pipeline builder with DAG execution and visual workflow management.",
     tags: ["Next.js", "TypeScript", "React Flow", "Gemini API", "Trigger.dev"],
     icon: <Layout className="w-8 h-8 text-blue-400" />,
-    color: "blue"
+    color: "blue",
+    github: "https://github.com/tradologi/nextflow",
+    live: "https://docs.google.com/videos/d/1VT3ycecaynVt2ssmUz8I3dQx_RUQckVuhr51qO2Qq2k/edit?usp=drive_link"
   },
   {
     title: "AI Chatbot Assistant",
@@ -223,8 +229,8 @@ export default function App() {
               </button>
             ))}
             <a
-              href="/resume.pdf"
-              download="Pradeep_Singh_Resume.pdf"
+              href="/pradeepAiMLggsipu.pdf"
+              download="pradeepAiMLggsipu.pdf"
               className="btn-outline text-center flex items-center justify-center gap-2 mt-2"
             >
               <Download size={15} />
@@ -271,8 +277,8 @@ export default function App() {
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               {/* PRIMARY: Download Resume */}
               <motion.a
-                href="/resume.pdf"
-                download="Pradeep_Singh_Resume.pdf"
+                href="/pradeepAiMLggsipu.pdf"
+                download="pradeepAiMLggsipu.pdf"
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
                 className="btn-primary w-full sm:w-auto px-8 py-4 text-base flex items-center justify-center gap-2 group"
@@ -292,7 +298,7 @@ export default function App() {
               </motion.button>
 
               <motion.a
-                href="https://github.com/singhxpradeep"
+                href="https://github.com/tradologi"
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.03 }}
@@ -391,7 +397,7 @@ export default function App() {
                   </div>
                   <div className="space-y-4">
                     {[
-                      ["Location", "India"],
+                      ["Location", "delhi india"],
                       ["Education", "B.Tech in AI & ML"],
                       ["Status", "Final Year"],
                       ["Focus", "LLMs · RAG · Full-Stack AI"]
@@ -498,13 +504,17 @@ export default function App() {
 
                   <div className="flex items-center gap-3 pt-4 border-t border-white/10">
                     <a
-                      href="#"
+                      href={project.github || "#"}
+                      target={project.github ? "_blank" : undefined}
+                      rel={project.github ? "noopener noreferrer" : undefined}
                       className="flex-1 text-center py-2 rounded-lg bg-white/5 hover:bg-white/10 text-white font-medium text-xs transition-colors border border-white/5 flex items-center justify-center gap-1.5"
                     >
                       <Github size={13} /> Code
                     </a>
                     <a
-                      href="#"
+                      href={project.live || "#"}
+                      target={project.live ? "_blank" : undefined}
+                      rel={project.live ? "noopener noreferrer" : undefined}
                       className="flex-1 text-center py-2 rounded-lg bg-teal-500/10 hover:bg-teal-500/20 text-teal-300 font-medium text-xs transition-colors border border-teal-500/20 flex items-center justify-center gap-1.5"
                     >
                       <ExternalLink size={13} /> Live
@@ -534,7 +544,7 @@ export default function App() {
                 <span className="inline-block text-blue-400 font-bold uppercase tracking-widest text-xs mb-2 px-3 py-1 bg-blue-500/10 rounded-full border border-blue-500/20">
                   IBM SkillsBuild
                 </span>
-                <h3 className="text-2xl font-bold text-white mt-3">AI/ML Intern</h3>
+                <h3 className="text-2xl font-bold text-white mt-3">Data Analyst Intern</h3>
               </div>
               <span className="text-slate-500 text-sm font-medium mt-1 md:text-right">Summer Internship</span>
             </div>
@@ -578,6 +588,7 @@ export default function App() {
             </p>
             <p className="text-slate-500 mb-12 text-sm">
               pradeepsingh73856@gmail.com
+              ,+917060841125
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -591,7 +602,7 @@ export default function App() {
                 Email Me
               </motion.a>
               <motion.a
-                href="https://linkedin.com/in/singhxpradeep"
+                href="https://www.linkedin.com/in/pradeepxsingh"
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.04 }}
